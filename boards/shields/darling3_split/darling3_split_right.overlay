@@ -4,7 +4,7 @@
     col-offset = <7>;
 };
 
-/* USB at the bottom. The PCB is rotated 180 degrees, so reverse both axes. */
+/* Only the columns are mirrored. The inner column is U, J, M, Space. */
 &kscan_darling {
     /* COL6 .. COL0 */
     col-gpios
@@ -16,11 +16,11 @@
         , <&pro_micro  7 GPIO_ACTIVE_HIGH>
         , <&pro_micro  6 GPIO_ACTIVE_HIGH>
         ;
-    /* ROW8, ROW6, ROW4, ROW2 */
+    /* ROW2, ROW4, ROW6, ROW8 from top to bottom */
     row-gpios
-        = <&pro_micro 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-        , <&pro_micro 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+        = <&pro_micro 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
         , <&pro_micro 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
-        , <&pro_micro 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+        , <&pro_micro 4 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+        , <&pro_micro 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
         ;
 };
